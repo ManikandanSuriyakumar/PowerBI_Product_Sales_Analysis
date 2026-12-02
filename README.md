@@ -37,8 +37,6 @@ The report is organized into two pages:
 
 The report includes slicers for category, month, state, city, sub-category, and order date, allowing users to explore the report using different filters.
 
-> **Scope note:** This README is based on the report pages, visual definitions, field bindings, and table names identified in the supplied PBIX file. It describes what each visual is designed to analyze. Numeric findings and rankings are not stated unless they can be verified from the underlying data.
-
 ---
 
 ## 🎯 Project Objectives
