@@ -251,17 +251,15 @@ This report can help stakeholders investigate questions such as:
 
 ## 📷 Project Screenshots
 
-Add the screenshots exported from Power BI Desktop to a folder named `Screenshots` in the same repository as this README.
-
 ### Data Model View
 
 ![Data Model View – Power BI](Sales_Report_Images/Product_Sales_Data_Modeling.png)
 
-### Report Page 1 – Product Sales Overview
+### Product Sales Report 1 
 
 ![Product Sales Report 1](Sales_Report_Images/Product_Sales_Analysis_Report_1.png)
 
-### Report Page 2 – Detailed Sales Analysis
+### Product Sales Report 2
 
 ![Product Sales Report 2](Sales_Report_Images/Product_Sales_Analysis_Report_2.png)
 
